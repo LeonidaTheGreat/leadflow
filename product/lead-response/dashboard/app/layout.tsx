@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { UtmCaptureTracker } from "@/components/utm-capture-tracker";
 import { XrayOverlay } from "@/components/XrayOverlay";
+import { CortexDeckWidget } from "@/components/CortexDeckWidget";
 import { PostHogProvider } from "@/components/PostHogProvider";
 import "./globals.css";
 
@@ -68,6 +69,7 @@ export default function RootLayout({
           <UtmCaptureTracker />
           {children}
           <XrayOverlay />
+          <CortexDeckWidget project="leadflow" />
         </PostHogProvider>
       </body>
     </html>
